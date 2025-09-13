@@ -1,4 +1,4 @@
-# Proyecto Monopoly-Dormammu - Análisis de Machine Learning
+# Proyecto Monopoly-Dormammu - Machine Learning
 
 ## Descripción del Proyecto
 
@@ -15,7 +15,6 @@ El banco Monopoly, con una larga trayectoria en el mercado chileno, ha sido reci
 
 ### Notebooks de Análisis
 - **[EV1 - Machine Learning.ipynb]** - Análisis exploratorio inicial y preparación de datos
-- **[EV1 - Machine Learning.pdf]** - Documento con el Notebook ejecutado en su totalidad
 - **[EV2 - Machine Learning.ipynb]** - Desarrollo y entrenamiento de modelos de machine learning
 - **[EV3 - Machine Learning.ipynb]** - Evaluación avanzada de modelos y optimización
 
